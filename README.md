@@ -90,3 +90,13 @@ I used Bolt.new and Claude. The tool, date, prompts, outputs, problems, changes 
 
 - `checkAvailability` still reads the room data directly, so a test cannot give it a different catalog.
 - No automated test checks the screen. The empty state, the refresh on room change and the responsive layout were checked by hand.
+
+
+# Smart Campus Room Availability Checker
+
+## Setup
+npm install
+npm run dev
+
+## Run tests
+npm test
