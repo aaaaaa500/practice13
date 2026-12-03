@@ -60,12 +60,14 @@ export function checkAvailability(
     };
   }
 
-  // Rule: no booking longer than 120 minutes.
+    // Rule: no booking longer than 120 minutes.
   const duration = minutesBetween(start, end);
   if (duration > MAX_MINUTES) {
     return {
       status: "unavailable",
-      message: `Bookings cannot be longer than ${MAX_MINUTES} minutes. Your request is ${Math.round(duration)} minutes.`,
+      // Same message as before, plus a hint what to do next.
+      // Тот же текст, что был, плюс подсказка, что делать дальше.
+      message: `Bookings cannot be longer than ${MAX_MINUTES} minutes. Your request is ${Math.round(duration)} minutes. Please shorten it to ${MAX_MINUTES} minutes or less.`,
     };
   }
 
